@@ -12,5 +12,5 @@ Consistira en ganar mas dinero a manera que vas apostando y como dijimos en los 
 ## Tutorial
 #### 1.Menu
 La aplicación comenzara en el menú donde se recopilan datos acerca del participante. 
-![](C:\Users\aitor\OneDrive\Documentos\UNIVERSIDAD ETSIDI\INFORMATICA\trabajo informatica\screenshoots\menu principal.png)
+![](https://gyazo.com/36d26d1cdaff9332df0f40253ec6ef3b)
 
