@@ -23,7 +23,7 @@ Si es menor de edad, el programa se cerrara inmediatamente.
 ### 2.Menu de elección de juego.
 Aparecerá la opción de elección de los 4 juegos mecionados al principio: Atrapa un millón, la ruleta,las tragaperras y el blackjack. Y deberá elejir el juego según el número que se le ha establecido.Una vez ponga el número ese juego se ejecutará y aprecera en pantalla.
 
-https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/MENU%20ELECCION%20DE%20JUEGO.png?raw=true
+![menú]https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/MENU%20ELECCION%20DE%20JUEGO.png?raw=true
 
 ### 3.Juegos
 #### 3.1 Tragaperras
