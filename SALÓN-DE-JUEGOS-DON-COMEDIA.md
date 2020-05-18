@@ -27,6 +27,18 @@ Aparecerá la opción de elección de los 4 juegos mecionados al principio: Atra
 
 
 
+
+![menu](C:\Users\aitor\OneDrive\Documentos\UNIVERSIDAD ETSIDI\INFORMATICA\trabajo informatica\screenshoots\36d26d1cdaff9332df0f40253ec6ef3b.png)
+
+
+
+
+
+
+
+
+
+
 ### 3.Juegos
 #### 3.1 Tragaperras
 Consistirá en un juego clásico de tragaperras, donde comenzara con 5 avances
