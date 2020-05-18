@@ -13,7 +13,7 @@ Consistirá en ganar mas dinero a manera que vas apostando y como dijimos en los
 ### 1.Recopilación de datos 
 La aplicación comenzara en el menú donde se recopilan datos acerca del participante. 
 
-
+![registro](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/REGISTRO.png)
 
 Si es menor de edad, el programa se cerrara inmediatamente.
 
