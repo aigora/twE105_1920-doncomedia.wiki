@@ -17,26 +17,27 @@ La aplicación comenzara en el menú donde se recopilan datos acerca del partici
 
 Si es menor de edad, el programa se cerrara inmediatamente.
 
-
+![registro menor de edad](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/REGISTRO%20MENOR%20DE%20EDAD.png?raw=true)
 
 
 ### 2.Menu de elección de juego.
 Aparecerá la opción de elección de los 4 juegos mecionados al principio: Atrapa un millón, la ruleta,las tragaperras y el blackjack. Y deberá elejir el juego según el número que se le ha establecido.Una vez ponga el número ese juego se ejecutará y aprecera en pantalla.
 
-
+https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/MENU%20ELECCION%20DE%20JUEGO.png?raw=true
 
 ### 3.Juegos
 #### 3.1 Tragaperras
 Consistirá en un juego clásico de tragaperras, donde comenzara con 5 avances que te servirán para poder comenzar el juego.
 
+![tragaperras](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/MENU%20TRAGAPERRAS.png?raw=true)
+
  Si pulsa la tecla del número '1' le se ejecutara la opción de comprar más avances siempre que tengas dinero para poder comprarlos.
 
+![compra avances](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/opcion%20de%20comprar%20avances%20en%20tragaperras.png?raw=true)
 
 Si pulsa '0' comenzara el juego y mediante las teclas 'a','s' y 'd' moverá ls respectivas columnas con fin de igualas los terminos de una fila.
 
-
-
-
+![juego tragaperras](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/TRAGAPERRAS.png?raw=true)
 
 Una vez acabado el juego le aparecerá su dinero y la opción de jugar de nuevo mediante la tecla '1' que le hará volver al menú
 
