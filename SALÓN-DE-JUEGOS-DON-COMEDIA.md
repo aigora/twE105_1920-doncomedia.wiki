@@ -27,7 +27,7 @@ Aparecerá la opción de elección de los 4 juegos mecionados al principio: Atra
 
 ### 3.Juegos
 #### 3.1 Tragaperras
-Consistirá en un juego clásico de tragaperras, donde comenzara con 5 avances que te servirán para poder comenzar el juego.
+Consistirá en un juego clásico de tragaperras, donde comenzara con 5 avances que te servirán para poder ¡iniciar el juego sin gastos.
 
 ![tragaperras](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/MENU%20TRAGAPERRAS.png?raw=true)
 
