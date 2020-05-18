@@ -27,7 +27,7 @@ Aparecerá la opción de elección de los 4 juegos mecionados al principio: Atra
 
 ### 3.Juegos
 #### 3.1 Tragaperras
-Consistirá en un juego clásico de tragaperras, donde comenzara con 5 avances que te servirán para poder ¡iniciar el juego sin gastos.
+Consistirá en un juego clásico de tragaperras, donde comenzara con 5 avances que te servirán para poder iniciar el juego sin gastos.
 
 ![tragaperras](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/MENU%20TRAGAPERRAS.png?raw=true)
 
@@ -35,7 +35,7 @@ Consistirá en un juego clásico de tragaperras, donde comenzara con 5 avances q
 
 ![compra avances](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/opcion%20de%20comprar%20avances%20en%20tragaperras.png?raw=true)
 
-Si pulsa '0' comenzara el juego y mediante las teclas 'a','s' y 'd' moverá ls respectivas columnas con fin de igualas los terminos de una fila.
+Si pulsa '0' comenzara el juego y mediante las teclas 'a','s' y 'd' moverá las respectivas columnas con fin de igualar los términos de una fila.
 
 ![juego tragaperras](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/TRAGAPERRAS.png?raw=true)
 
@@ -43,20 +43,20 @@ Una vez acabado el juego le aparecerá su dinero y la opción de jugar de nuevo 
 
 #### 3.2 Ruleta
 Si pulsa la tecla '2' en el menú de elección de juegos aparecerá la clásica ruleta.
-En un inicio le pedirá de cuanto desea realizar su apuesta y el dinero que maneja en ese momento.
+En un inicio le pedirá de cuanto desea realizar su apuesta.
 
 ![apuesta ruleta](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/apuesta%20ruleta.png?raw=true)
 
-Una vez realizada la apuesta le dará la opción de elegir entre un número, números pares o números impares pulsando los respectivos números asignados a cada término.
+Una vez realizada la apuesta aparecerá el dinero que mantiene en ese momento ,y le dará la opción de elegir entre un número, números pares o números impares pulsando los respectivos números asignados a cada término.
 
-Tras esto se procederá a la ejecución del giro de la ruleta y saldrá un número aleatorio. Si concuerda con la apuesta realizada ganara dinero y sino lo perderá.
+Tras esto se procederá a la ejecución del giro de la ruleta que generará un número aleatorio. Si concuerda con la apuesta realizada ganara dinero y sino lo perderá.
 Y se le dará la opción de volver al menú de elección pulsando '1'
 
 ![ruleta](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/ruleta.png?raw=true)
 
 #### 3.3 Blackjack.
 Si pulsa la tecla '3' en el menú de elección de juegos aparecerá el blackjack.
-En un inicio le pedirá de cuanto desea realizar su apuesta.
+En un inicio le pedirá de cuanto desea realizar su apuesta al igual que en la ruleta.
 Tras esto deberá como menciona en el juego llegar a 21 puntos con las cartas que se le dan y con las que puede ir sumando pulsando la tecla '+', si desea parar de sumar cartas y hacer recuento debera pulsar'0'.
 
 ![blackjack](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/blackjack%20parte%20de%20cartas.png?raw=true)
