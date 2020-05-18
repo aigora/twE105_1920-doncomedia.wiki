@@ -69,8 +69,14 @@ Consistirá en un todo o nada.Es obligatorio apostar todo su dinero y tendrá qu
 
 ![Atrapa un millón](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/ATRAPA%20UN%20MILL%C3%93N.png?raw=true)
 
- Apartir de la quinta pregunta se le da la opción de abandonar al propio concurstante.
+En la quinta pregunta se le da la opción de abandonar al propio concurstante.
 
+![retirarse atrapa](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/MENU%20ABANDONO%20ATRAPA.png?raw=true)
+
+Y si aciertas las 10 preguntas te llevaras el lote de un millón de euros.
+
+
+Y estos serían todos los juegos posibles dentro de la aplicación.
 
 
 
