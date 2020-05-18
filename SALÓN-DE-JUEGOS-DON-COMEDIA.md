@@ -3,11 +3,11 @@
 
 ## Descripción de la aplicación.
 
-La aplicación consistirá en un clásico salón de juegos donde se le dará al participante, mayor de edad, la oportunidad de jugar a 4 juegos distintos: Atrapa un millón, la ruleta,las tragaperras y el blackjack. En cada uno de estos  tendra la opción de ganar más dinero, ya sea apostando tu propio dinero o en algunos casos como el tragaperras, se le dara la oportunidad de jugar sin tener que apostar.
+La aplicación consistirá en un clásico salón de juegos donde se le dará al participante (mayor de edad) la oportunidad de jugar a 4 juegos distintos: Atrapa un millón, la ruleta,las tragaperras y el blackjack. En cada uno de estos  tendrá la opción de ganar más dinero, ya sea apostando su propio dinero o en algunos casos como el tragaperras, se le dara la oportunidad de jugar sin tener que apostar.
 
 ## Objetivo
 
-Consistira en ganar mas dinero a manera que vas apostando y como dijimos en los objetivos principales,queremos demostrar las minúsculas probabilidades de tener éxito en los juegos de azar, así como los problemas que causa economicamente a un individuo.
+Consistirá en ganar mas dinero a manera que vas apostando y como dijimos en los objetivos principales,queremos demostrar las minúsculas probabilidades de tener éxito en los juegos de azar, así como los problemas que causa economicamente a un individuo.
 
 ## Tutorial
 ### 1.Recopilación de datos 
@@ -51,10 +51,17 @@ Una vez realizada la apuesta le dara la opción de elejir entre un número, núm
 
 Tras esto se procederá a la ejecución del giro de la ruleta y saldrá un número aleatorio. Si concuerda con la apuesta realizada ganara dinero y sino lo perderá.
 Y se le dará la opción de volver al menú de elección pulsando '1'
+
 #### 3.3 Blackjack.
 Si pulsa la tecla '3' en el menú de elección de juegos aparecerá el blackjack.
 En un inicio le pedirá de cuanto desea realizar su apuesta.
-Tras esto deberá como menciona en el juego llegar a 21 puntos con las cartas que se le dan y con las que puede ir sumando pulsando la tecla '+'
+Tras esto deberá como menciona en el juego llegar a 21 puntos con las cartas que se le dan y con las que puede ir sumando pulsando la tecla '+', si desea parar de sumar cartas y hacer recuento debera pulsar'0'.
+
+
+Y finalmente aparecerá el resultado del juego,así como el dinero ganado/perdido/recuperado, y la opción de volver a jugar pulsando '1'.
+
+####  3.4 Atrapa un millón.
+Consistirá en un todo o nada.Es obligatorio apostar todo su dinero y tendrá que acertar 10 preguntas. Apartir de la quinta pregunta se le da la opción de abandonar al propio concurstante.
 
 
 
