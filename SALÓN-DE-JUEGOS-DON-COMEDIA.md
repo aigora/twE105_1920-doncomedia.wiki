@@ -23,7 +23,7 @@ Si es menor de edad, el programa se cerrara inmediatamente.
 ### 2.Menu de elección de juego.
 Aparecerá la opción de elección de los 4 juegos mecionados al principio: Atrapa un millón, la ruleta,las tragaperras y el blackjack. Y deberá elejir el juego según el número que se le ha establecido.Una vez ponga el número ese juego se ejecutará y aprecera en pantalla.
 
-![menú]https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/MENU%20ELECCION%20DE%20JUEGO.png?raw=true
+![menu](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/MENU%20ELECCION%20DE%20JUEGO.png?raw=true)
 
 ### 3.Juegos
 #### 3.1 Tragaperras
@@ -44,25 +44,32 @@ Una vez acabado el juego le aparecerá su dinero y la opción de jugar de nuevo 
 #### 3.2 Ruleta
 Si pulsa la tecla '2' en el menú de elección de juegos aparecerá la clásica ruleta.
 En un inicio le pedirá de cuanto desea realizar su apuesta y el dinero que maneja en ese momento.
-Una vez realizada la apuesta le dara la opción de elejir entre un número, números pares o números impares pulsando los respectivos números asignados a cada término.
 
+![apuesta ruleta](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/apuesta%20ruleta.png?raw=true)
 
-
-
+Una vez realizada la apuesta le dará la opción de elegir entre un número, números pares o números impares pulsando los respectivos números asignados a cada término.
 
 Tras esto se procederá a la ejecución del giro de la ruleta y saldrá un número aleatorio. Si concuerda con la apuesta realizada ganara dinero y sino lo perderá.
 Y se le dará la opción de volver al menú de elección pulsando '1'
+
+![ruleta](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/ruleta.png?raw=true)
 
 #### 3.3 Blackjack.
 Si pulsa la tecla '3' en el menú de elección de juegos aparecerá el blackjack.
 En un inicio le pedirá de cuanto desea realizar su apuesta.
 Tras esto deberá como menciona en el juego llegar a 21 puntos con las cartas que se le dan y con las que puede ir sumando pulsando la tecla '+', si desea parar de sumar cartas y hacer recuento debera pulsar'0'.
 
-
+![blackjack](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/blackjack%20parte%20de%20cartas.png?raw=true)
 Y finalmente aparecerá el resultado del juego,así como el dinero ganado/perdido/recuperado, y la opción de volver a jugar pulsando '1'.
 
+![resultado blackjack](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/resultado%20blackjack.png?raw=true)
+
 ####  3.4 Atrapa un millón.
-Consistirá en un todo o nada.Es obligatorio apostar todo su dinero y tendrá que acertar 10 preguntas. Apartir de la quinta pregunta se le da la opción de abandonar al propio concurstante.
+Consistirá en un todo o nada.Es obligatorio apostar todo su dinero y tendrá que acertar 10 preguntas.
+
+![Atrapa un millón](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/ATRAPA%20UN%20MILL%C3%93N.png?raw=true)
+
+ Apartir de la quinta pregunta se le da la opción de abandonar al propio concurstante.
 
 
 
