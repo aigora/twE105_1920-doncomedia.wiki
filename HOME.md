@@ -7,7 +7,7 @@ La aplicación consistirá en un clásico salón de juegos donde se le dará al 
 
 ## Objetivo
 
-Consistirá en ganar mas dinero a manera que vas apostando y como dijimos en los objetivos principales,queremos demostrar las minúsculas probabilidades de tener éxito en los juegos de azar, así como los problemas que causa economicamente a un individuo.
+Consistirá en ganar mas dinero a manera que vas apostando,así como tratar de recrear lo que sería un pequeño salón de juegos y como dijimos en los objetivos principales,queremos demostrar las minúsculas probabilidades de tener éxito en los juegos de azar, así como los problemas que causa economicamente a un individuo.
 
 ## Tutorial
 ### 1.Recopilación de datos 
