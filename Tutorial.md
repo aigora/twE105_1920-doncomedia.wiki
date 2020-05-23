@@ -1,4 +1,4 @@
-## Tutorial
+
 ### 1.Recopilación de datos 
 La aplicación comenzara en el menú donde se recopilan datos acerca del participante. 
 
