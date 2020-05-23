@@ -27,7 +27,7 @@ Aparecerá la opción de elección de los 4 juegos mecionados al principio: Atra
 
 ### 3.Juegos
 #### 3.1 Tragaperras
-Consistirá en un juego clásico de tragaperras, donde comenzara con 5 avances que te servirán para poder iniciar el juego sin gastos.
+Consistirá en un juego clásico de tragaperras, donde comenzará con 5 avances que te servirán para poder iniciar el juego sin gastos.
 
 ![tragaperras](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/MENU%20TRAGAPERRAS.png?raw=true)
 
@@ -35,11 +35,11 @@ Consistirá en un juego clásico de tragaperras, donde comenzara con 5 avances q
 
 ![compra avances](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/opcion%20de%20comprar%20avances%20en%20tragaperras.png?raw=true)
 
-Si pulsa '0' comenzara el juego y mediante las teclas 'a','s' y 'd' moverá las respectivas columnas con fin de igualar los términos de una fila.
+Si pulsa '0' iniciará el juego y mediante las teclas 'a','s' y 'd' moverá las respectivas columnas con fin de igualar los términos en una de ellas.
 
 ![juego tragaperras](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/TRAGAPERRAS.png?raw=true)
 
-Una vez acabado el juego le aparecerá su dinero y la opción de jugar de nuevo mediante la tecla '1' que le hará volver al menú
+Una vez acabado el juego le aparecerá su dinero y la opción de volver al menú mediante la tecla '1' 
 
 #### 3.2 Ruleta
 Si pulsa la tecla '2' en el menú de elección de juegos aparecerá la clásica ruleta.
