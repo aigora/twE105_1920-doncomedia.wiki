@@ -29,3 +29,29 @@ En cuanto a la implementación de ficheros:
 El primero de ellos se basa en las cartas del blackjack.
 
 [Cartas Blackjack](https://github.com/aigora/twE105_1920-doncomedia/blob/master/cartas.txt)
+
+En este fichero comprobamos el valor de cada carta y lo aplicamos al juego con fin de llevar acabo y ejecutar la aplicación de forma correcta
+```
+FILE *pf;
+	pf = fopen("cartas.txt","r");
+	for(i=0;i<48;i++)
+	{
+		fscanf(pf,"%d,%[^\n]\n",&j1.j[i].valor,j1.j[i].carta);
+	}
+	fseek(pf, 0, SEEK_SET);
+	for(i=0;i<48;i++)
+	{
+		fscanf(pf,"%d,%[^\n]\n",&j2.j[i].valor,j2.j[i].carta);
+	}
+	fclose(pf);
+```
+
+El siguiente fichero implementado es en el juego de atrapa un milló.En este se recopilan todas las preguntas de la aplicación
+[preguntas atrapa un millón](https://github.com/aigora/twE105_1920-doncomedia/blob/master/preguntas.txt)
+```
+FILE *pf;
+	pf = fopen("preguntas.txt", "r");
+	
+	for(i=0;i<10;i++)
+		fscanf(pf, " %[^\n]\n%[^;];\n%d",p[i].pregunta,p[i].respuesta,&p[i].correcta);
+```
