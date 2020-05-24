@@ -11,6 +11,8 @@ Consistirá en ganar mas dinero a manera que vas apostando,así como tratar de r
 
 ## [Tutorial](https://github.com/aigora/twE105_1920-doncomedia/wiki/Tutorial)
 
+## [Funcionamiento](https://github.com/aigora/twE105_1920-doncomedia/wiki/Funcionamiento)
+
 
 
 
