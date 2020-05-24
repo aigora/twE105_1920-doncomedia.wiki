@@ -47,7 +47,8 @@ FILE *pf;
 ```
 
 El siguiente fichero implementado es en el juego de atrapa un milló.En este se recopilan todas las preguntas de la aplicación
-[preguntas atrapa un millón](https://github.com/aigora/twE105_1920-doncomedia/blob/master/preguntas.txt)
+
+[Preguntas atrapa un millón](https://github.com/aigora/twE105_1920-doncomedia/blob/master/preguntas.txt)
 ```
 FILE *pf;
 	pf = fopen("preguntas.txt", "r");
