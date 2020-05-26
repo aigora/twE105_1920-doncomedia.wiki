@@ -1,4 +1,4 @@
-## Descripción de la aplicación.
+
 
 La aplicación consistirá en un clásico salón de juegos donde se le dará al participante (mayor de edad) la oportunidad de jugar a 4 juegos distintos: Atrapa un millón, la ruleta,las tragaperras y el blackjack. En cada uno de estos  tendrá la opción de ganar más dinero, ya sea apostando su propio dinero o en algunos casos como el tragaperras, se le dara la oportunidad de jugar sin tener que apostar.
 
