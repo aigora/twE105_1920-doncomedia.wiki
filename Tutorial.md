@@ -4,7 +4,7 @@ La aplicación comenzara en el menú donde se recopilan datos acerca del partici
 
 ![registro](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/REGISTRO.png)
 
-Si es menor de edad, el programa se cerrara inmediatamente.
+Si es menor de edad, el programa repetirá el registro.
 
 ![registro menor de edad](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/REGISTRO%20MENOR%20DE%20EDAD.png?raw=true)
 
@@ -28,7 +28,7 @@ Si pulsa '0' iniciará el juego y mediante las teclas 'a','s' y 'd' moverá las 
 
 ![juego tragaperras](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/TRAGAPERRAS.png?raw=true)
 
-Una vez acabado el juego le aparecerá su dinero y la opción de volver al menú mediante la tecla '1' 
+Una vez acabado el juego le aparecerá su dinero y la opción de volver al menú mediante la tecla '1' .
 
 #### 3.2 Ruleta
 Si pulsa la tecla '2' en el menú de elección de juegos aparecerá la clásica ruleta.
@@ -39,7 +39,7 @@ En un inicio le pedirá de cuanto desea realizar su apuesta.
 Una vez realizada la apuesta aparecerá el dinero que mantiene en ese momento ,y le dará la opción de elegir entre un número, números pares o números impares pulsando los respectivos números asignados a cada término.
 
 Tras esto se procederá a la ejecución del giro de la ruleta que generará un número aleatorio. Si concuerda con la apuesta realizada ganara dinero y sino lo perderá.
-Y se le dará la opción de volver al menú de elección pulsando '1'
+Y se le dará la opción de volver al menú de elección pulsando '1'.
 
 ![ruleta](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/ruleta.png?raw=true)
 
