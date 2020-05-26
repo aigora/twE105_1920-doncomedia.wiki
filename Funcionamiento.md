@@ -1,6 +1,6 @@
 Hemos tratado de implementar gran parte de los procedimientos aprendidos en clase.
 ## Funciones
-Encontramos la implementación de funciones principalmente para desarrollar los juegos. Cada juego mantiene una función donde se basa en el argumento del dinero, su función es desarrollar la aplicación de cada juego mantiendo el dinero que se va decretando según se avanza el juego
+Encontramos la implementación de ```funciones``` principalmente para desarrollar los juegos. Cada juego mantiene una función donde se basa en el argumento del dinero, su función es desarrollar la aplicación de cada juego mantiendo el dinero que se va decretando según se avanza el juego
 ```
 long long int tragaperras(long long int dinero);
 long long int ruleta(long long int dinero);
@@ -24,7 +24,7 @@ typedef struct
 
 ## Ficheros
 
-En cuanto a la implementación de ficheros:
+En cuanto a la implementación de ```ficheros```:
 
 El primero de ellos se basa en las cartas del blackjack.
 
