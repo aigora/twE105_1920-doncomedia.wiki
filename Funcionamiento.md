@@ -117,7 +117,7 @@ long long int tragaperras(long long int dinero)
 ```
 
 Son funciones muy largas así que no adjuntare todas,si quiere comprobar el resto lo podrá hacer mediante este enlace al propio 
-[Código](https://github.com/aigora/twE105_1920-doncomedia/blob/master/DonComedia.c).
+[Código](https://github.com/aigora/twE105_1920-doncomedia/blob/master/DonComedia.c). (Pinchando en la palabra "codigo")
 
 
 ## Estructuras
