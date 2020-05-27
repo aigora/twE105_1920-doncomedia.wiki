@@ -114,7 +114,8 @@ long long int tragaperras(long long int dinero)
 			while(p!='1' && avances>=0);
 		break;
 	}
-
+Son funciones muy largas así que no adjuntare todas,si quiere comprobar el resto lo podrá hacer mediante este enlace al propio código
+[Código](https://github.com/aigora/twE105_1920-doncomedia/blob/master/DonComedia.c)
 ```
 ## Estructuras
 Hemos tratado de utilizar estructuras con ``typedef struct ``,con fin de emplearlas para acortar el código principal y para almacenar diferentes tipos de datos en un identificador.
