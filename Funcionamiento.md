@@ -46,7 +46,7 @@ FILE *pf;
 	fclose(pf);
 ```
 
-El siguiente fichero implementado es en el juego de atrapa un millón. En este se recopilan todas las preguntas de la aplicación con sus correspondientes apartados.
+El siguiente fichero implementado es en el juego de atrapa un millón. En este se recopilan todas las preguntas de la aplicación con sus correspondientes apartados. Se presenta una pregunta con sus cuatro posibles respuestas, si se acierta la pregunta, el participante accede a la siguiente
 
 [Preguntas atrapa un millón](https://github.com/aigora/twE105_1920-doncomedia/blob/master/preguntas.txt)
 ```
