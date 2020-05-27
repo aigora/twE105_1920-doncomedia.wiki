@@ -6,6 +6,114 @@ long long int tragaperras(long long int dinero);
 long long int ruleta(long long int dinero);
 long long int blackjack(long long int dinero);
 long long int atrapa(long long int dinero);
+```
+Un ejemplo de una de estas funciones es está,la del tragaperras
+```
+long long int tragaperras(long long int dinero)
+{
+	system("cls");
+	int a,s,d,q,w,e,z,x,c,i,avances=5;
+	char p='1';
+	srand (time(NULL));
+	a = rand() % 10;
+	s = rand() % 10;
+	d = rand() % 10;
+	printf("Bienvenido a la tragaperras, para ganar dinero los 3 numeros centrales deben coincidir,\n");
+	printf("el premio sera proporcional a los numeros.\n");
+	printf("Para hacer avanzar las ruedas hay que pulsar 'a','s' y 'd'\n");
+	printf("Empezaras jugando con 5 avances\nPara comprar mas pulsa 1\n");
+	printf("Para jugar pulsa 0\n");
+	scanf("%s",&p);
+	switch (p)
+	{
+		case'1':
+			system("cls");
+			do
+			{
+				printf("Tienes %lli$\n",dinero);
+				printf("Cada avance cuesta 50$\n");
+				printf("Cuantos quieres?");
+				scanf("%d",&i);
+				if (dinero<(50*i))
+				{
+					printf("No tienes suficiente dinero\n");
+				}
+				else if (dinero>=(50*i))
+				{
+					dinero-=(50*i);
+					avances+=i;
+					i=0;
+				}
+			}while(i!=0);
+		case '0':
+			do
+			{
+				system("cls");
+				
+				if (a==-1)
+				{a=9;}
+				if (s==-1)
+				{s=9;}
+				if (d==-1)
+				{d=9;}
+				if (a==10)
+				{a=0;}
+				if (s==10)
+				{s=0;}
+				if (d==10)
+				{d=0;}
+				q=a-1;w=s-1;e=d-1;z=a+1;x=s+1;c=d+1;
+				if (q==-1)
+				{q=9;}
+				if (w==-1)
+				{w=9;}
+				if (e==-1)
+				{e=9;}
+				if (z==10)
+				{z=0;}
+				if (x==10)
+				{x=0;}
+				if (c==10)
+				{c=0;}
+				printf("|%d | %d | %d|\n\n",q,w,e);
+				printf("|%d | %d | %d|\n\n",a,s,d);
+				printf("|%d | %d | %d|\n",z,x,c);	
+				if (a==s && s==d)
+				{
+					if (a==0)
+					{
+						printf("PREMIO GORDO!!!\nHas ganado 100000$\n");
+						dinero+=100000;
+						
+					}
+					else
+					{
+						printf("PREMIO!!!\nHas ganado %d$\n",a*s*d*10);
+						dinero+=(a*s*d*10);
+					}
+					avances=0;
+				}
+				if (avances!=0)
+				{		
+					scanf("%s",&p);
+					switch (p)
+					{
+						case 'a':
+							a--;
+						break;
+						case 's':
+								s--;
+						break;
+						case 'd':
+							d--;
+						break;
+					}
+				}
+				avances--;
+			}
+			while(p!='1' && avances>=0);
+		break;
+	}
 
 ```
 ## Estructuras
