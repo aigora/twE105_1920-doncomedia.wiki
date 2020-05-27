@@ -7,7 +7,7 @@ long long int ruleta(long long int dinero);
 long long int blackjack(long long int dinero);
 long long int atrapa(long long int dinero);
 ```
-Un ejemplo de una de estas funciones es está, la del tragaperras.
+Un ejemplo de una de estas funciones es está, la del tragaperras. Como es el caso son funciones bastante extensas que desarrollan el juego en si.
 ```
 long long int tragaperras(long long int dinero)
 {
