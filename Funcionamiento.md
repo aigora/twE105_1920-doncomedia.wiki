@@ -229,5 +229,4 @@ fscanf(pf, "%d.%[^;];\n",&x[i].num,x[i].chiste);
 fclose(pf);
 }
 ```
-Es el mencionado en el apartado de funciones y en este se recopilan datos acerca de los chistes que van desarrollandose y apareciendo según se progresa en la aplicación. El fichero es este:
-[Código](https://github.com/aigora/twE105_1920-doncomedia/blob/master/DonComedia.c). (Pinchando en la palabra "codigo")
+Es el mencionado en el apartado de funciones y en este se recopilan datos acerca de los chistes que van desarrollandose y apareciendo según se progresa en la aplicación. El fichero es este: [Chistes](https://github.com/aigora/twE105_1920-doncomedia/blob/master/chistes.txt) y es muy util ya que reduce el espacio
