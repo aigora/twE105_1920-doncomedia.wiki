@@ -120,6 +120,44 @@ Son funciones muy largas así que no adjuntare todas,si quiere comprobar el rest
 [Código](https://github.com/aigora/twE105_1920-doncomedia/blob/master/DonComedia.c). (Pinchando en la palabra "codigo")
 
 
+Otra función muy importante y en la que encontramos un fichero es esta:
+```
+char chiste(int v,char b)
+{
+	srand(time(NULL));
+int i;
+chistes x[11];
+char n;
+FILE *pf;
+
+
+pf = fopen("chistes.txt","r");
+if (pf == NULL)
+    {
+      printf("Parece que don Comedia no quiere salir a contar uno de sus chistes, lo sentimos.\n");
+      return -1;
+    }
+  else
+  {
+for(i=1;i<11;i++)
+{
+fscanf(pf, "%d.%[^;];\n",&x[i].num,x[i].chiste);
+}
+
+fclose(pf);
+}
+
+
+ n= rand() % 11+1;  
+return  printf("%s\n\n\n",x[n]);
+
+
+}
+```
+Sem emplea para la asignación aleatoria de un chiste que se encuentra almacenado en el fichero 
+[Chistes](https://github.com/aigora/twE105_1920-doncomedia/blob/master/chistes.txt)
+
+
 ## Estructuras
 Hemos tratado de utilizar estructuras con ``typedef struct ``,con fin de emplearlas para acortar el código principal y para almacenar diferentes tipos de datos en un identificador.
 Este caso es el ejemplo de una estructura con fin de recopilar el registro personal de una persona.
