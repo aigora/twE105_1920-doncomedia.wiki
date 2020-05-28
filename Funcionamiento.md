@@ -154,8 +154,8 @@ return  printf("%s\n\n\n",x[n]);
 
 }
 ```
-Sem emplea para la asignación aleatoria de un chiste que se encuentra almacenado en el fichero 
-[Chistes](https://github.com/aigora/twE105_1920-doncomedia/blob/master/chistes.txt)
+Se empléa para la asignación aleatoria de un chiste que se encuentra almacenado en el fichero 
+[Chistes](https://github.com/aigora/twE105_1920-doncomedia/blob/master/chistes.txt) y es muy util ya que reduce el espacio tanto en las demas funciones como en el código principal
 
 
 ## Estructuras
