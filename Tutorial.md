@@ -66,3 +66,6 @@ Y si aciertas las 10 preguntas te llevaras el lote de un millón de euros.
 
 
 Y estos serían todos los juegos posibles dentro de la aplicación.
+
+Aparte de todos los juegos en su interior encontramos distintos chistes proporcionados por el jefe del Salón de Juegos, Don Comedia. Un ejemplo de uno de ellos sería:
+![Chiste](https://github.com/aigora/twE105_1920-doncomedia/blob/master/IMAGENES/Chiste.png)
