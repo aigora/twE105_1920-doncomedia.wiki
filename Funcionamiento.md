@@ -160,7 +160,7 @@ Se empléa para la asignación aleatoria de un chiste que se encuentra almacenad
 
 ## Estructuras
 Hemos tratado de utilizar estructuras con ``typedef struct ``,con fin de emplearlas para acortar el código principal y para almacenar diferentes tipos de datos en un identificador.
-Este caso es el ejemplo de una estructura con fin de recopilar el registro personal de una persona.
+Este caso es el ejemplo de una estructura con fin de recopilar el registro personal del jugador.
 ```
 typedef struct
 {
@@ -172,6 +172,7 @@ typedef struct
 	int carta1,carta2;
 }jugador;
 ```
+
 
 ## Ficheros
 
@@ -207,3 +208,26 @@ FILE *pf;
 	for(i=0;i<10;i++)
 		fscanf(pf, " %[^\n]\n%[^;];\n%d",p[i].pregunta,p[i].respuesta,&p[i].correcta);
 ```
+El último fichero es este:
+```
+FILE *pf;
+
+
+pf = fopen("chistes.txt","r");
+if (pf == NULL)
+    {
+      printf("Parece que don Comedia no quiere salir a contar uno de sus chistes, lo sentimos.\n");
+      return -1;
+    }
+  else
+  {
+for(i=1;i<11;i++)
+{
+fscanf(pf, "%d.%[^;];\n",&x[i].num,x[i].chiste);
+}
+
+fclose(pf);
+}
+```
+Es el mencionado en el apartado de funciones y en este se recopilan datos acerca de los chistes que van desarrollandose y apareciendo según se progresa en la aplicación. El fichero es este:
+[Código](https://github.com/aigora/twE105_1920-doncomedia/blob/master/DonComedia.c). (Pinchando en la palabra "codigo")
